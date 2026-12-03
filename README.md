@@ -54,7 +54,7 @@ I enjoy building reliable infrastructure, automating repetitive tasks, managing 
 
 ---
 
-## 🎯 Current Focus
+##  Current Focus
 
 - AWS Cloud Infrastructure
 - Infrastructure as Code with Terraform
@@ -65,7 +65,7 @@ I enjoy building reliable infrastructure, automating repetitive tasks, managing 
 
 ---
 
-## 🏆 DevOps Goals
+##  DevOps Goals
 
 - Build real-world cloud infrastructure projects
 - Automate infrastructure provisioning
@@ -76,7 +76,7 @@ I enjoy building reliable infrastructure, automating repetitive tasks, managing 
 ---
 
 
-### ⚡ Automate Everything. Deploy Anything. Scale Everywhere.
+###  Automate Everything. Deploy Anything. Scale Everywhere.
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=120&section=footer" width="100%" />
 
