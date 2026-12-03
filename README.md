@@ -1,4 +1,4 @@
-# 👨‍💻 DevOps Engineer | Cloud & Automation Enthusiast
+#  DevOps Engineer | Cloud & Automation Enthusiast
 
 <div align="center">
 
